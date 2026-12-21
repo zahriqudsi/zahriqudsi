@@ -11,8 +11,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=22D3EE&center=true&vCenter=true&width=600&lines=Automating+deployments;Keeping+servers+secure+and+fast;Making+sure+email+gets+delivered" alt="Automating deployments, keeping servers secure and fast, making sure email gets delivered" />
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=0891b2)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers)
+![Profile views](https://komarev.com/ghpvc/?username=zahriqudsi&color=0891b2)
+![Followers](https://img.shields.io/github/followers/zahriqudsi?label=Followers)
 
 </div>
 
@@ -92,7 +92,7 @@ Scripts that back up multiple VPS servers to Dropbox with retention rules.
 ### 📂 More on GitHub
 Browse my public repositories.
 
-[![Repositories](https://img.shields.io/badge/VIEW_REPOSITORIES-0891b2?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME?tab=repositories)
+[![Repositories](https://img.shields.io/badge/VIEW_REPOSITORIES-0891b2?style=for-the-badge&logo=github)](https://github.com/zahriqudsi?tab=repositories)
 
 </td>
 </tr>
@@ -119,10 +119,10 @@ Browse my public repositories.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" alt="GitHub streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zahriqudsi&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=zahriqudsi&theme=tokyonight" alt="GitHub streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zahriqudsi&layout=compact&theme=tokyonight" alt="Most used languages" />
 
 </div>
 
